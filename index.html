@@ -1,0 +1,503 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="LT Lawson TechHub - Modern technology solutions.">
+<title>LT Lawson TechHub</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#071426;color:white;line-height:1.6}
+header{background:#0b1d35;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:22px;font-weight:bold;color:#00bfff}
+nav a{color:white;text-decoration:none;margin:8px}
+nav a:hover{color:#00bfff}
+.hero{text-align:center;padding:110px 6%;background:linear-gradient(135deg,#071426,#124477,#071426)}
+.hero h1{font-size:40px;margin-bottom:20px}
+.hero h1 span{color:#00bfff}
+.hero p{max-width:650px;margin:auto;color:#d0dbea}
+.btn{display:inline-block;margin-top:25px;padding:13px 25px;background:#00aaff;color:white;text-decoration:none;border-radius:7px;font-weight:bold}
+section{padding:70px 6%}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:30px;color:#00bfff}
+.section-title p{color:#bdc9d9}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:#10243e;padding:30px 22px;border:1px solid #1d4266;border-radius:12px;transition:.3s}
+.card:hover{transform:translateY(-7px);border-color:#00bfff}
+.icon{font-size:38px}
+.card h3{margin:12px 0;color:#00bfff}
+.card p{color:#c5d1df}
+.about{background:#0b1d35;text-align:center}
+.about p{max-width:750px;margin:auto;color:#d0dbea}
+.contact{text-align:center}
+.whatsapp{display:inline-block;margin-top:20px;padding:14px 25px;background:#25d366;color:white;text-decoration:none;border-radius:30px;font-weight:bold}
+footer{background:#030b16;padding:25px;text-align:center;color:#aab8c9}
+footer span{color:#00bfff}
+@media(max-width:600px){
+header{flex-direction:column;gap:12px}
+nav a{font-size:13px;margin:5px}
+.hero{padding:80px 6%}
+.hero h1{font-size:32px}
+}
+/* Modern LT Lawson TechHub Upgrade */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    line-height: 1.7;
+    color: #ffffff;
+}
+
+header {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.hero {
+    background:
+    linear-gradient(rgba(7,20,40,0.85),rgba(7,20,40,0.95)),
+    radial-gradient(circle at top, #123c68, #071428);
+    padding: 130px 6%;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.btn {
+    background: #00bfff;
+    color: #071428;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ffffff;
+    transform: translateY(-4px);
+}
+
+.card {
+    background: #102944;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #17466b;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #00bfff;
+    box-shadow: 0 10px 25px rgba(0,191,255,0.15);
+}
+
+footer {
+    background: #06101e;
+    text-align: center;
+    padding: 25px;
+    color: #b8c9dc;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    header {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}footer {
+    background: #061a40;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px;
+    border-top: 3px solid #008cff;
+}
+
+footer h3 {
+    color: #008cff;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    margin: 10px 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+/* LT Lawson TechHub Portfolio */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+.portfolio-card {
+    background: #102944;
+    border: 1px solid #17618c;
+    border-radius: 14px;
+    padding: 14px;
+    overflow: hidden;
+    transition: .3s;
+}
+.portfolio-card:hover {
+    transform: translateY(-6px);
+    border-color: #00bfff;
+    box-shadow: 0 10px 28px rgba(0,191,255,.16);
+}
+.preview {
+    min-height: 190px;
+    border-radius: 9px;
+    overflow: hidden;
+    background: linear-gradient(135deg,#06152b,#07518a);
+    border: 1px solid #087fc0;
+}
+.company-preview {
+    background: linear-gradient(135deg,#101d39,#174e75);
+}
+.personal-preview {
+    background: linear-gradient(135deg,#071426,#153d68);
+}
+.preview-nav {
+    padding: 13px 10px;
+    background: rgba(0,0,0,.3);
+    color: #00c5ff;
+    font-size: 11px;
+    font-weight: bold;
+}
+.preview-nav span {
+    display: block;
+    color: #d8eaff;
+    font-size: 9px;
+    margin-top: 7px;
+}
+.preview-content {
+    padding: 25px 14px;
+}
+.preview-content h3 {
+    color: white;
+    font-size: 21px;
+    line-height: 1.3;
+}
+.preview-content p {
+    color: #d0dbea;
+    font-size: 12px;
+    margin: 9px 0 15px;
+}
+.preview-button {
+    display: inline-block;
+    background: #00aaff;
+    color: #071426;
+    border-radius: 20px;
+    padding: 7px 12px;
+    font-size: 10px;
+    font-weight: bold;
+}
+.portfolio-card > h3 {
+    color: #00bfff;
+    margin: 14px 0 5px;
+}
+.portfolio-card > p {
+    color: #c5d1df;
+    font-size: 14px;
+}
+.sample-tag {
+    display: inline-block;
+    margin-top: 12px;
+    color: #00c5ff;
+    font-size: 11px;
+    border: 1px solid #087fc0;
+    border-radius: 20px;
+    padding: 3px 10px;
+}
+
+
+/* Premium Lawson TechHub Pricing */
+#pricing {
+    background: #08182c;
+}
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+    align-items: stretch;
+}
+.pricing-card {
+    background: linear-gradient(160deg, #122b49, #0b1c32);
+    border: 1px solid #24496c;
+    border-radius: 16px;
+    padding: 30px 24px;
+    display: flex;
+    flex-direction: column;
+    transition: .3s;
+}
+.pricing-card:hover {
+    transform: translateY(-7px);
+    border-color: #00bfff;
+    box-shadow: 0 12px 30px rgba(0,191,255,.13);
+}
+.pricing-card.featured {
+    border: 2px solid #00bfff;
+    background: linear-gradient(160deg, #16395e, #10243e);
+}
+.plan-label {
+    color: #00bfff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.pricing-card h3 {
+    font-size: 22px;
+    margin: 12px 0;
+}
+.plan-price {
+    font-size: 38px;
+    color: #ffffff;
+    font-weight: bold;
+    margin: 8px 0;
+}
+.plan-price span {
+    font-size: 15px;
+    color: #00bfff;
+}
+.plan-description {
+    color: #bdc9d9;
+    font-size: 14px;
+    min-height: 55px;
+}
+.plan-features {
+    list-style: none;
+    margin: 22px 0;
+    flex-grow: 1;
+}
+.plan-features li {
+    color: #d0dbea;
+    padding: 9px 0;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    font-size: 14px;
+}
+.plan-features li::before {
+    content: "✓";
+    color: #00bfff;
+    font-weight: bold;
+    margin-right: 10px;
+}
+.pricing-btn {
+    display: block;
+    text-align: center;
+    background: #00aaff;
+    color: #071426;
+    padding: 13px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+.pricing-btn:hover {
+    background: #ffffff;
+}
+.plan-badge {
+    background: #00bfff;
+    color: #071426;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    align-self: flex-start;
+}
+
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">
+<img src="logo.png?v=3" alt="LT Lawson TechHub Logo" style="width:65px;height:65px;object-fit:contain;">
+</div><nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#pricing">Pricing</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>Building the <span>Digital Future.</span></h1>
+<p>We build modern, professional and mobile-friendly websites that help businesses grow and succeed online.</p>
+<a href="https://wa.me/2348101677152?text=Hello%20LT%20Lawson%20TechHub%2C%20I%20am%20interested%20in%20getting%20a%20professional%20website.%20Please%20send%20me%20your%20packages%20and%20prices." class="btn">Order Your Website</a>
+</section>
+
+
+<section id="portfolio">
+    <div class="section-title">
+        <h2>Our Portfolio</h2>
+        <p>Explore sample website designs created by LT Lawson TechHub.</p>
+    </div>
+
+    <div class="portfolio-grid">
+        <div class="portfolio-card">
+            <div class="preview business-preview">
+                <div class="preview-nav">BUSINESS NAME <span>HOME &nbsp; ABOUT &nbsp; CONTACT</span></div>
+                <div class="preview-content">
+                    <h3>Grow Your Business Online</h3>
+                    <p>Professional solutions for your business.</p>
+                    <span class="preview-button">GET STARTED</span>
+                </div>
+            </div>
+            <h3>Business Website</h3>
+            <p>A modern website to showcase services and attract customers.</p>
+            <span class="sample-tag">Sample design</span>
+        </div>
+
+        <div class="portfolio-card">
+            <div class="preview company-preview">
+                <div class="preview-nav">YOUR COMPANY <span>HOME &nbsp; SERVICES</span></div>
+                <div class="preview-content">
+                    <h3>Building Trust Through Excellence</h3>
+                    <p>A professional online presence for your company.</p>
+                    <span class="preview-button">LEARN MORE</span>
+                </div>
+            </div>
+            <h3>Company Website</h3>
+            <p>A polished website that presents your company professionally.</p>
+            <span class="sample-tag">Sample design</span>
+        </div>
+
+        <div class="portfolio-card">
+            <div class="preview personal-preview">
+                <div class="preview-nav">MY PERSONAL BRAND <span>PROFILE &nbsp; CONTACT</span></div>
+                <div class="preview-content">
+                    <h3>Welcome to My Website</h3>
+                    <p>Showcasing skills, experience and personal projects.</p>
+                    <span class="preview-button">VIEW PROFILE</span>
+                </div>
+            </div>
+            <h3>Personal Website</h3>
+            <p>A clean personal website for professionals and individuals.</p>
+            <span class="sample-tag">Sample design</span>
+        </div>
+    </div>
+</section>
+
+<section id="services">
+    <div class="section-title">
+        <h2>Our Services</h2>
+        <p>Professional website solutions designed to grow your business.</p>
+    </div>
+    <div class="services">
+        <div class="card">
+            <div class="icon">🌐</div>
+            <h3>Website Development</h3>
+            <p>Modern, professional and mobile-friendly websites for individuals and businesses.</p>
+        </div>
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Business Website Design</h3>
+            <p>Professional business websites that help companies build their online presence and attract customers.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+<div class="section-title"><h2>About LT Lawson TechHub</h2></div>
+<p>LT Lawson TechHub is committed to delivering modern digital solutions that help individuals and businesses embrace technology and build for the future.</p>
+</section>
+
+<section class="contact" id="contact">
+<div class="section-title">
+<h2>Let's Build Something Great</h2>
+<p>Have a project or business idea? Let's talk.</p>
+</div>
+<a href="https://wa.me/2348101677152?text=Hello%20LT%20Lawson%20TechHub%2C%20I%20am%20interested%20in%20getting%20a%20professional%20website.%20Please%20send%20me%20your%20packages%20and%20prices." class="whatsapp">Contact Us on WhatsApp</a>
+</section>
+
+
+<section id="pricing">
+    <div class="section-title">
+        <h2>Our Pricing Plans</h2>
+        <p>Transparent pricing. Professional solutions. Exceptional value.</p>
+    </div>
+
+    <div class="pricing-grid">
+
+        <div class="pricing-card">
+            <span class="plan-label">STARTER PLAN</span>
+            <h3>Essential Website</h3>
+            <div class="plan-price">$100 <span>/ project</span></div>
+            <p class="plan-description">
+                The perfect starting point for individuals and small businesses.
+            </p>
+            <ul class="plan-features">
+                <li>1–3 custom pages</li>
+                <li>Mobile-responsive design</li>
+                <li>WhatsApp integration</li>
+                <li>Contact form</li>
+                <li>Basic SEO setup</li>
+            </ul>
+            <a class="pricing-btn" href="https://wa.me/2348101677152?text=Hello%20Lawson%20TechHub%2C%20I%20am%20interested%20in%20the%20$100%20Starter%20Plan.">
+                Get Started
+            </a>
+        </div>
+
+        <div class="pricing-card featured">
+            <span class="plan-badge">MOST POPULAR</span>
+            <span class="plan-label">PROFESSIONAL PLAN</span>
+            <h3>Business Website</h3>
+            <div class="plan-price">$250 <span>/ project</span></div>
+            <p class="plan-description">
+                A complete professional online presence for growing businesses.
+            </p>
+            <ul class="plan-features">
+                <li>5–7 custom pages</li>
+                <li>Premium UI/UX design</li>
+                <li>Mobile-first development</li>
+                <li>SEO optimization</li>
+                <li>Contact and inquiry forms</li>
+                <li>Social media integration</li>
+            </ul>
+            <a class="pricing-btn" href="https://wa.me/2348101677152?text=Hello%20Lawson%20TechHub%2C%20I%20am%20interested%20in%20the%20$250%20Professional%20Plan.">
+                Get Started
+            </a>
+        </div>
+
+        <div class="pricing-card">
+            <span class="plan-label">ENTERPRISE PLAN</span>
+            <h3>Advanced Digital Solution</h3>
+            <div class="plan-price">$500 <span>/ project</span></div>
+            <p class="plan-description">
+                Advanced digital experiences for ambitious and established businesses.
+            </p>
+            <ul class="plan-features">
+                <li>8–12 custom pages</li>
+                <li>Advanced UI/UX design</li>
+                <li>Custom website functionality</li>
+                <li>Advanced SEO setup</li>
+                <li>Business integrations</li>
+                <li>Priority technical support</li>
+            </ul>
+            <a class="pricing-btn" href="https://wa.me/2348101677152?text=Hello%20Lawson%20TechHub%2C%20I%20am%20interested%20in%20the%20$500%20Enterprise%20Plan.">
+                Get Started
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h3>LT LAWSON TECHHUB</h3>
+    <p>Building the Digital Future.</p>
+    <p>Website Development | Business Website Design</p>
+    <p>© 2026 LT Lawson TechHub. All Rights Reserved.</p>
+</footer></body>
+</html>
+
